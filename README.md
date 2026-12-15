@@ -1,7 +1,7 @@
 
 ### NAGDiff: Pixel-Space Diffusion with Null-Space Guidance and Adaptive Token Granularity for Image Super-Resolution
 
-> [[Paper](https://arxiv.org/pdf/2612.12848)] &emsp; [[Supplemental Material](https://arxiv.org/pdf/2612.12848)] &emsp;
+> [[Paper](https://arxiv.org/pdf/2612.12848)] &emsp; [[Supplemental Material](https://arxiv.org/pdf/2612.12848)] &emsp;![visitors](https://visitor-badge.laobi.icu/badge?page_id=Chanson94/NAGDiff)
 
 > Hao Chen<sup>1,2</sup>, 
 [Junyang Chen](https://jychen9811.github.io/)<sup>1,2</sup>, 
